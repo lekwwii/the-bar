@@ -1,4 +1,99 @@
-<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Výběr z našeho baru | THE BAR.</title><link rel="stylesheet" href="style.css">
-<header><a href="index.html">THE BAR.</a><nav><a href="firmy.html">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a><a href="sluzby.html">Služby</a><a href="menu.html">Koktejly</a><a href="realizace.html">Realizace</a><a href="poptavka.html">Poptávka</a></nav><button onclick="document.querySelector('dialog').showModal()">Menu ☰</button></header>
-<dialog><button onclick="this.parentNode.close()">Zavřít ×</button><a href="firmy.html">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a><a href="sluzby.html">Služby</a><a href="menu.html">Koktejly</a><a href="realizace.html">Realizace</a><a href="poptavka.html">Poptávka</a></dialog>
-<main><section><small>THE BAR. &nbsp; / &nbsp; Koktejly</small><h1>Výběr z našeho baru</h1><p>Ukázka koktejlů pro vaše menu.</p><a class="cta" href="poptavka.html">Poptat akci ↗</a></section><article><div>Lana’s Kiss · brusinka a růže</div><div>Tropics · gin a marakuja</div><div>Plum Buzz · bez alkoholu</div></article></main><footer><a href="mailto:thebar.event@gmail.com">thebar.event@gmail.com</a></footer></html>
+<!doctype html>
+<html lang="cs" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#08111E">
+  <title>Autorské koktejly | THE BAR.</title>
+  <meta name="description" content="Ochutnávka z našeho menu. Vyberte si oblíbené chutě, doplníme je o klasiku i nealkoholické koktejly.">
+  <link rel="alternate" hreflang="en" href="en/cocktails.html">
+  <link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
+  <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+  <link rel="preload" href="fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body class="inner">
+  <a href="#main" class="skip">Přeskočit na obsah</a>
+  <header class="mast">
+    <div class="bar">
+      <a href="index.html" class="wordmark"><img src="brand/THE_BAR_Primary_Ivory.svg" alt="THE BAR." width="15985" height="2673"></a>
+      <nav class="desktop" aria-label="Hlavní navigace">
+        <details class="dropdown">
+          <summary>Typy akcí<span class="chevron"></span></summary>
+          <div><a href="znacky.html">Značky a VIP</a><a href="firmy.html">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a></div>
+        </details><a href="sluzby.html">Služby</a><a href="menu.html" aria-current="page">Koktejly</a><a href="realizace.html">Realizace</a>
+      </nav>
+      <div class="actions">
+        <a class="lang" data-language href="en/cocktails.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a href="poptavka.html" class="request">Poptávka<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a>
+        <button type="button" class="opener" aria-controls="navigation" aria-haspopup="dialog" aria-expanded="false" aria-label="Otevřít menu" hidden><span></span><span></span></button>
+        <noscript><a href="#links">Menu</a></noscript>
+      </div>
+    </div>
+  </header>
+  <dialog id="navigation" aria-label="Menu">
+    <div class="bar"><a href="index.html" class="wordmark"><img src="brand/THE_BAR_Primary_Ivory.svg" alt="THE BAR." width="15985" height="2673"></a><div class="actions"><a class="lang" data-language href="en/cocktails.html" hreflang="en" lang="en" aria-label="English">EN</a>
+      <form method="dialog"><button class="closer" aria-label="Zavřít menu" autofocus><span></span><span></span></button></form>
+    </div></div>
+    <div class="inside">
+      <nav aria-label="Mobilní navigace"><a href="znacky.html"><span aria-hidden="true">01</span>Značky a VIP</a><a href="firmy.html"><span aria-hidden="true">02</span>Firemní akce</a><a href="svatby.html"><span aria-hidden="true">03</span>Svatby</a><a href="oslavy.html"><span aria-hidden="true">04</span>Soukromé oslavy</a><a href="sluzby.html"><span aria-hidden="true">05</span>Služby</a><a href="menu.html" aria-current="page"><span aria-hidden="true">06</span>Koktejly</a><a href="realizace.html"><span aria-hidden="true">07</span>Realizace</a></nav>
+      <a href="poptavka.html" class="btn">Poptat akci<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a>
+      <div class="contact"><a href="tel:+420775505805">+420 775 505 805</a><a href="mailto:thebar.event@gmail.com">thebar.event@gmail.com</a></div>
+    </div>
+  </dialog>
+  <main id="main">
+    <section class="wrap page-head"><p class="eyebrow">THE BAR. &nbsp; / &nbsp; Koktejly</p>
+      <h1>Autorské koktejly</h1><p class="lead">Ochutnávka z našeho menu. Vyberte si oblíbené chutě, doplníme je o klasiku i nealkoholické koktejly.</p>
+    </section><section class="paper wrap collection">
+      <div class="drinks"><figure>
+          <img src="../assets/images/foto%20web%20novy%202/LANA%20s%20KISS.webp" alt="" loading="lazy" decoding="async" width="2048" height="2048">
+          <figcaption>Lana’s Kiss<small>vodka · brusinka · růže · citron</small></figcaption>
+        </figure><figure>
+          <img src="../assets/images/foto%20web%20novy%202/TROPICS.webp" alt="" loading="lazy" decoding="async" width="2048" height="2048">
+          <figcaption>Tropics<small>gin · marakuja · citron · Sprite</small></figcaption>
+        </figure><figure>
+          <img src="../assets/images/foto%20web%20novy%202/GALAXY.webp" alt="" loading="lazy" decoding="async" width="2048" height="2048">
+          <figcaption>Galaxy<small>vodka · broskev · marakuja · liči · citron</small></figcaption>
+        </figure><figure>
+          <img src="../assets/images/foto%20web%20novy%202/CLOUD.webp" alt="" loading="lazy" decoding="async" width="2048" height="2048">
+          <figcaption>Cloud<small>gin · marakuja · bílek · skořice · citron</small></figcaption>
+        </figure><figure>
+          <img src="../assets/images/foto%20web%20novy%202/VICE%20%26%20ICE.webp" alt="" loading="lazy" decoding="async" width="2048" height="2048">
+          <figcaption>Vice &amp; Ice<small>Passoã · vanilka · citron · prosecco · soda</small></figcaption>
+        </figure><figure>
+          <img src="../assets/images/foto%20web%20novy%202/LA%20PRIMA%20NOTTE.webp" alt="" loading="lazy" decoding="async" width="2048" height="2048">
+          <figcaption>La Prima Notte<small>tequila · agáve · liči · citron</small></figcaption>
+        </figure></div>
+    </section><section class="wrap services">
+      <div class="section-top"><h2>Co pro vás zajistíme</h2>
+        <a href="sluzby.html" class="underline">Všechny služby<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a></div>
+      <div class="service-grid"><article id="print">
+          <img src="../assets/images/SLUZBY/printp2.webp" alt="" loading="lazy">
+          <h3>Potisk koktejlů</h3><p>Pomocí Print Pen přeneseme logo, iniciály nebo krátký vzkaz na pěnu koktejlu. Předem spolu vybereme motiv i vhodný drink.</p>
+        </article><article id="bubble">
+          <img src="../assets/images/SLUZBY/flavourb3.webp" alt="" loading="lazy">
+          <h3>Aromatická bublina</h3><p>Na sklenici vytvoříme pomocí Flavour Blasteru bublinu. Když praskne, uvolní vůni, kterou jsme vybrali ke koktejlu.</p>
+        </article><article id="zero">
+          <img src="../assets/images/SLUZBY/mc2.webp" alt="" loading="lazy">
+          <h3>Nealkoholický bar</h3><p>Sestavíme celé menu bez alkoholu nebo zařadíme několik nealkoholických koktejlů vedle vašich oblíbených klasik.</p>
+        </article></div>
+    </section>
+  </main>
+  <section class="closing paper">
+      <img src="brand/THE_BAR_Symbol_MidnightSapphire.svg" width="56" height="45" alt="">
+      <h2>Probereme vaši akci?</h2><a href="poptavka.html" class="btn">Poptat akci<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a>
+    </section>
+  <footer id="links">
+    <div class="foot">
+      <a href="index.html"><img class="signature" src="brand/THE_BAR_Descriptor_Ivory.svg" alt="THE BAR. Premium Cocktail Catering" width="15985" height="4381"></a>
+      <nav><a href="znacky.html">Značky a VIP</a><a href="firmy.html">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a></nav>
+      <nav><a href="sluzby.html">Služby</a><a href="menu.html" aria-current="page">Koktejly</a><a href="realizace.html">Realizace</a><a href="poptavka.html">Poptávka</a></nav>
+      <div class="contact"><a href="mailto:thebar.event@gmail.com">thebar.event@gmail.com</a><a href="tel:+420775505805">+420 775 505 805</a><a href="https://www.instagram.com/thebar.catering/">Instagram <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a></div>
+    </div>
+    <div class="fine"><span>© THE BAR.</span><a class="lang" data-language href="en/cocktails.html" hreflang="en" lang="en" aria-label="English">EN</a><a href="#top">Nahoru<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1v21m-8-8 8 8 8-8"/></svg></a></div>
+  </footer>
+</body>
+</html>

@@ -1,4 +1,87 @@
-<!doctype html><html lang="cs"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Bar v barvách vaší značky | THE BAR.</title><link rel="stylesheet" href="style.css">
-<header><a href="index.html">THE BAR.</a><nav><a href="firmy.html">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a><a href="sluzby.html">Služby</a><a href="menu.html">Koktejly</a><a href="realizace.html">Realizace</a><a href="poptavka.html">Poptávka</a></nav><button onclick="document.querySelector('dialog').showModal()">Menu ☰</button></header>
-<dialog><button onclick="this.parentNode.close()">Zavřít ×</button><a href="firmy.html">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a><a href="sluzby.html">Služby</a><a href="menu.html">Koktejly</a><a href="realizace.html">Realizace</a><a href="poptavka.html">Poptávka</a></dialog>
-<main><section><small>THE BAR. &nbsp; / &nbsp; Firemní akce</small><h1>Bar v barvách vaší značky</h1><p>Od otevření butiku po večírek pro celý tým.</p><a class="cta" href="poptavka.html">Poptat akci ↗</a></section><article><div>Welcome drink při příchodu</div><div>Koktejl v barvách značky</div><div>Logo na pěně koktejlu</div></article></main><footer><a href="mailto:thebar.event@gmail.com">thebar.event@gmail.com</a></footer></html>
+<!doctype html>
+<html lang="cs" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#08111E">
+  <title>Koktejlový bar na firemní akci | THE BAR.</title>
+  <meta name="description" content="Naplánujeme první přípitek i večerní bar podle programu konference, galavečera nebo firemního večírku.">
+  <link rel="alternate" hreflang="en" href="en/corporate.html">
+  <link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
+  <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+  <link rel="preload" href="fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body class="inner">
+  <a href="#main" class="skip">Přeskočit na obsah</a>
+  <header class="mast">
+    <div class="bar">
+      <a href="index.html" class="wordmark"><img src="brand/THE_BAR_Primary_Ivory.svg" alt="THE BAR." width="15985" height="2673"></a>
+      <nav class="desktop" aria-label="Hlavní navigace">
+        <details class="dropdown">
+          <summary>Typy akcí<span class="chevron"></span></summary>
+          <div><a href="znacky.html">Značky a VIP</a><a href="firmy.html" aria-current="page">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a></div>
+        </details><a href="sluzby.html">Služby</a><a href="menu.html">Koktejly</a><a href="realizace.html">Realizace</a>
+      </nav>
+      <div class="actions">
+        <a class="lang" data-language href="en/corporate.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        <a href="poptavka.html?event=firmy" class="request">Poptávka<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a>
+        <button type="button" class="opener" aria-controls="navigation" aria-haspopup="dialog" aria-expanded="false" aria-label="Otevřít menu" hidden><span></span><span></span></button>
+        <noscript><a href="#links">Menu</a></noscript>
+      </div>
+    </div>
+  </header>
+  <dialog id="navigation" aria-label="Menu">
+    <div class="bar"><a href="index.html" class="wordmark"><img src="brand/THE_BAR_Primary_Ivory.svg" alt="THE BAR." width="15985" height="2673"></a><div class="actions"><a class="lang" data-language href="en/corporate.html" hreflang="en" lang="en" aria-label="English">EN</a>
+      <form method="dialog"><button class="closer" aria-label="Zavřít menu" autofocus><span></span><span></span></button></form>
+    </div></div>
+    <div class="inside">
+      <nav aria-label="Mobilní navigace"><a href="znacky.html"><span aria-hidden="true">01</span>Značky a VIP</a><a href="firmy.html" aria-current="page"><span aria-hidden="true">02</span>Firemní akce</a><a href="svatby.html"><span aria-hidden="true">03</span>Svatby</a><a href="oslavy.html"><span aria-hidden="true">04</span>Soukromé oslavy</a><a href="sluzby.html"><span aria-hidden="true">05</span>Služby</a><a href="menu.html"><span aria-hidden="true">06</span>Koktejly</a><a href="realizace.html"><span aria-hidden="true">07</span>Realizace</a></nav>
+      <a href="poptavka.html?event=firmy" class="btn">Poptat akci<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a>
+      <div class="contact"><a href="tel:+420775505805">+420 775 505 805</a><a href="mailto:thebar.event@gmail.com">thebar.event@gmail.com</a></div>
+    </div>
+  </dialog>
+  <main id="main">
+    <section class="wrap duo event-head">
+      <div>
+        <p class="eyebrow">Firemní akce</p>
+        <h1>Firemní <em>akce</em></h1>
+        <p class="lead">Naplánujeme první přípitek i večerní bar podle programu konference, galavečera nebo firemního večírku.</p>
+        <a href="poptavka.html?event=firmy" class="btn">Poptat akci<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a>
+      </div>
+      <img src="media/pour.webp" fetchpriority="high" alt="">
+    </section><section class="wrap services">
+      <div class="section-top"><h2>Co pro vás zajistíme</h2>
+        <a href="sluzby.html" class="underline">Všechny služby<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a></div>
+      <div class="service-grid"><article id="welcome">
+          <img src="../assets/images/SLUZBY/wz3.webp" alt="" loading="lazy">
+          <h3>Přípitek na uvítanou</h3><p>Při příchodu hostům nabídneme sklenku prosecca nebo nealkoholický přípitek. Servis načasujeme podle příchodu hostů či konce obřadu.</p>
+        </article><article id="bar">
+          <img src="../assets/images/SLUZBY/BAR%20MAIN%20BLACK.webp" alt="" loading="lazy">
+          <h3>Koktejlový bar na klíč</h3><p>Přivezeme barovou stanici, led, suroviny a sklo. Naši barmani připraví místo před příchodem hostů a po akci vše odvezou.</p>
+        </article><article id="workshop">
+          <img src="../assets/images/SLUZBY/mc1.webp" alt="" loading="lazy">
+          <h3>Koktejlový workshop</h3><p>Hosté si za barem vyzkoušejí práci se šejkrem a pod vedením barmana si namíchají vlastní koktejl.</p>
+        </article></div>
+    </section><section class="wrap work"><div class="section-top"><h2>Vybrané realizace</h2><a href="realizace.html" class="underline">Naše realizace<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a></div>
+      <div class="cases"><a href="realizace.html#event-0" class="case-link">Jimmy Choo <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a><a href="realizace.html#event-1" class="case-link">H&amp;M <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a></div>
+    </section>
+  </main>
+  <section class="closing paper">
+      <img src="brand/THE_BAR_Symbol_MidnightSapphire.svg" width="56" height="45" alt="">
+      <h2>Probereme vaši akci?</h2><a href="poptavka.html?event=firmy" class="btn">Poptat akci<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a>
+    </section>
+  <footer id="links">
+    <div class="foot">
+      <a href="index.html"><img class="signature" src="brand/THE_BAR_Descriptor_Ivory.svg" alt="THE BAR. Premium Cocktail Catering" width="15985" height="4381"></a>
+      <nav><a href="znacky.html">Značky a VIP</a><a href="firmy.html" aria-current="page">Firemní akce</a><a href="svatby.html">Svatby</a><a href="oslavy.html">Soukromé oslavy</a></nav>
+      <nav><a href="sluzby.html">Služby</a><a href="menu.html">Koktejly</a><a href="realizace.html">Realizace</a><a href="poptavka.html?event=firmy">Poptávka</a></nav>
+      <div class="contact"><a href="mailto:thebar.event@gmail.com">thebar.event@gmail.com</a><a href="tel:+420775505805">+420 775 505 805</a><a href="https://www.instagram.com/thebar.catering/">Instagram <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16"/></svg></a></div>
+    </div>
+    <div class="fine"><span>© THE BAR.</span><a class="lang" data-language href="en/corporate.html" hreflang="en" lang="en" aria-label="English">EN</a><a href="#top">Nahoru<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1v21m-8-8 8 8 8-8"/></svg></a></div>
+  </footer>
+</body>
+</html>
